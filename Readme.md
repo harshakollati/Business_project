@@ -66,7 +66,6 @@ Business_project/
 ├── industrial_anomaly_detection.py
 ├── Project_Visualizations.docx
 ├── README.md
-└── .gitignore
 
 
 ## Installation and Execution
